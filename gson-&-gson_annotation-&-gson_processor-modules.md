@@ -1,14 +1,14 @@
 # Contents
 
-- [Notes](notes)
-- [Features](features)
-- [Download](download)
-- [How to use](how-to-use)
+- [Notes](#notes-)
+- [Features](#features-)
+- [Download](#download-)
+- [How to use](#how-to-use-)
     - [Simple Use Cases](#simple-use-cases-)
     - [Complex Use Cases](#complex-use-cases-)
     - [All Cases](#all-cases-)
 
-## Notes [▴](#contents)<a name="notes"></a>
+## Notes [▴](#contents)
 
 - Didn't separate the base module from its annotation & processor ones since
 mostly they are all needed together & rarely used without them. 
@@ -16,7 +16,7 @@ mostly they are all needed together & rarely used without them.
 So for java consumer code check out the collapsed **Java Consumer Code** Word
 for how to use in java which is usually after kotlin how to use examples isa.
 
-## Features [▴](#contents-)
+## Features [▴](#contents)
 
 1. support conversion to/from JSON just by using extension functions of `Any?.toJson` & `String?.fromJson`.
 2. support conversion of **sealed classes** / **abstract classes** / **interfaces**
@@ -29,7 +29,7 @@ this is only where the annotation is needed and only for root type, Not needed f
 to save any custom object on a bundle, And surely that is, in addition, to put & get values from bundle easily without the need of explicitly mentioning the key
 which is already the feature of `buildGson` in `core_android` module. 
 
-## Download [▴](#contents-)
+## Download [▴](#contents)
 
 - add below in module level gradle
 ``` groovy
@@ -45,7 +45,7 @@ dependencies {
 }
 ```
 
-## How to use [▴](#contents-)
+## How to use [▴](#contents)
 
 - [Simple Use Cases](#simple-use-cases-)
 - [Complex Use Cases](#complex-use-cases-)
