@@ -7,6 +7,7 @@
     - [Simple Use Cases](#simple-use-cases-)
     - [Complex Use Cases](#complex-use-cases-)
     - [All Cases](#all-cases-)
+- [Dependencies](dependencies-)
 
 ## Notes [▴](#contents)
 
@@ -186,4 +187,23 @@ val int = getterBundle.get<Int>()
 assertEquals("string", string)
 assertEquals(customClass, this.customClass)
 assertEquals(int, 33) 
+```
+
+## Dependencies  [▴](#contents)
+
+- This module is built on top of the following dependencies
+``` groovy
+dependencies {
+    // Core Android
+    api project (':core_android')
+
+    // Gson Annotations
+    api project (':gson_annotation') // Can be excluded
+
+    // Kotlin reflection
+    api "org.jetbrains.kotlin:kotlin-reflect:$kotlin_version"
+
+    // Gson
+    api 'com.google.code.gson:gson:2.8.5'
+}
 ```
