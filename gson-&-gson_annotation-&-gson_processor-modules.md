@@ -7,7 +7,7 @@
     - [Simple Use Cases](#simple-use-cases-)
     - [Complex Use Cases](#complex-use-cases-)
     - [All Cases](#all-cases-)
-- [Dependencies](dependencies-)
+- [Dependencies](#dependencies-)
 
 ## Notes [▴](#contents)
 
