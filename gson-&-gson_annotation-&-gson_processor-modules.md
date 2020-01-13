@@ -1,14 +1,14 @@
 # Contents
 
-- [Notes](notes-)
-- [Features](features-)
-- [Download](download-)
-- [How to use](how-to-use-)
+- [Notes](notes)
+- [Features](features)
+- [Download](download)
+- [How to use](how-to-use)
     - [Simple Use Cases](#simple-use-cases-)
     - [Complex Use Cases](#complex-use-cases-)
     - [All Cases](#all-cases-)
 
-## Notes [▴](#contents-)
+## Notes [▴](#contents)<a name="notes"></a>
 
 - Didn't separate the base module from its annotation & processor ones since
 mostly they are all needed together & rarely used without them. 
