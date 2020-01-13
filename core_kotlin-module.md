@@ -3,7 +3,7 @@
 - [Features](#features-)
 - [Download](#download-)
 - [How to use](#how-to-use-)
-- [Dependencies](dependencies-)
+- [Dependencies](#dependencies-)
 
 ## Features [▴](#contents)
 
