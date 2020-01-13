@@ -189,7 +189,7 @@ assertEquals(customClass, this.customClass)
 assertEquals(int, 33) 
 ```
 
-## Dependencies  [▴](#contents)
+## Dependencies [▴](#contents)
 
 - This module is built on top of the following dependencies
 ``` groovy
