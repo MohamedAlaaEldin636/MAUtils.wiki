@@ -10,7 +10,7 @@
 - [Dependencies](#dependencies-)
 - [Release Notes](#release-notes-)
     - [Version `1.2.0`](#version-120-)
-    - [Version `1.2.0`](#version-110-)
+    - [Version `1.1.0`](#version-110-)
 
 ## Notes [▴](#contents)
 
