@@ -24,7 +24,7 @@ don't wanna migrate to annotations.
 2. Supports **Any Type** thanks to the other module in this library which is [gson module](gson-&-gson_annotation-&-gson_processor-modules) auto conversion will be done for you so you can save any custom object to `SharedPreference` easily without making the conversion to/from String yourself.
 Remember that's only in case the custom type is suitable for `SharedPreferences` otherwise for non-small sizes consider other options such as databases, files or cloud.
 
-3. additional functions are added for quick access instead of getting instance to `SharedPreferences` then performing edits for Ex. clearing all keys removing specific key in the file or checking if a key exists you just provide the file's name and we do the rest but also all other parameters are optional for customizability so No trade-offs for the concise code.
+3. additional functions are added for quick access instead of getting instance to `SharedPreferences` then performing edits for Ex. clearing all keys, removing specific key in the file or checking if a key exists you just provide the file's name and we do the rest but also all other parameters are optional for customizability so No trade-offs for the concise code.
 
 ## Download [▴](#contents)
 
@@ -47,16 +47,10 @@ dependencies {
 // No need for specific type name like putString
 val string = "string"
 context.sharedPrefSet("fileName", "key", string)
-string == context.sharedPrefGet("fileName", "key", "") // true
-
-// since Shared preference donot save null types then fallback 
-// to delete the key if is null
-val int: Int? = /*some code which might be null*/
-context.sharedPrefSet("fileName", "key", int, removeKeyIfValueIsNull = true)
 assertEquals(
-    int,
-    context.sharedPrefGet<Int?>("fileName", "key", null)
-) // true
+    string,
+    context.sharedPrefGet("fileName", "key"/* default value is optional */)
+)
 ```
 
 <details>
@@ -66,19 +60,11 @@ assertEquals(
 ``` java
 // No need for specific type name like putString
 String string = "string";
-SharedPrefUtils.set(context, "fileName", "key", string, String.class);
-string == SharedPrefUtils.get(context, "fileName", "k1", "", String.class); // true
-
-// since Shared preference donot save null types then fallback
-// to delete the key if is null
-Integer someInt = /*some code which might be null*/
-SharedPrefUtils.set(
-    context, "fileName", "key", someInt, Integer.class, true /* removeKeyIfValueIsNull */
+SharedPrefUtils.set(context, "fileName", "key", string);
+assertEquals(
+    string,
+    SharedPrefUtils.get(context, "fileName", "k1")
 );
-Integer newSomeInt = SharedPrefUtils.get(
-    context, "fileName", "key", null, Integer.class
-);
-someInt == newSomeInt // true
 ```
 
 </p>
@@ -101,19 +87,16 @@ context.sharedPrefSet(
 assertEquals(
     listOfPerson,
     context.sharedPrefGet("fileName", "key", emptyList())
-) // true
+)
 
-// Custom type with nested type params, this as the `gson` module in this
-// library states needs GsonConverter class so you can as well add it
-// for the conversion so that ANY type can be saved in shared preferences
+// Custom type with nested type params, only if java consumer code then GsonConverter would be needed isa.
 val value: Pair<Boolean, List<Pair<Int, Pair<Float, Double>>>> = true to listOf(
     5 to (6f to 5.6)
 )
 context.sharedPrefSet(
     fileName,
     "k3",
-    value,
-    gsonConverter = GsonConverterPairBooleanAndListPairIntAndPairFloatAndDouble()
+    value
 )
 ```
 
@@ -139,3 +122,16 @@ dependencies {
     api project (':gson')
 }
 ```
+
+## Release Notes [▴](#how-to-use-)
+
+### Version `1.2.0`
+
+- Fixed bug of having `null` as a default value in Set of string isa.
+- Removed removeValueIfKeyIsNull as it should be always true as it is a known state of SharedPreferences
+so deprecation to old approach is done.
+- Change to defValue when retrieving a value from SharedPreferences is now optional isa.
+
+### Version `1.1.0`
+
+- the stable release of the module.
