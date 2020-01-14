@@ -8,6 +8,9 @@
     - [Complex Use Cases](#complex-use-cases-)
     - [All Cases](#all-cases-)
 - [Dependencies](#dependencies-)
+- [Release Notes](#release-notes-)
+    - [Version `1.2.0`](#version-120-)
+    - [Version `1.2.0`](#version-110-)
 
 ## Notes [▴](#contents)
 
@@ -123,15 +126,15 @@ dependencies {
 }
 ```
 
-## Release Notes [▴](#how-to-use-)
+## Release Notes [▴](#contents)
 
-### Version `1.2.0`
+### Version `1.2.0` [▴](#release-notes-)
 
 - Fixed bug of having `null` as a default value in Set of string isa.
 - Removed removeValueIfKeyIsNull as it should be always true as it is a known state of SharedPreferences
 so deprecation to old approach is done.
 - Change to defValue when retrieving a value from SharedPreferences is now optional isa.
 
-### Version `1.1.0`
+### Version `1.1.0` [▴](#release-notes-)
 
 - the stable release of the module.
