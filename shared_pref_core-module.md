@@ -18,7 +18,7 @@ don't wanna migrate to annotations.
 
 ## Features [▴](#contents)
 
-1. for quicker coding it would be better instead of putString putInt to have one function name here is why `Context.sharedPrefSet` exists use it for all types, Also quicker than getting the `SharedPreferences` instance than edit then commit or apply changes all of that in one function with default parameter for common use cases so actually you only provide 3 things fileName, key and value. <br/>
+1. for quicker coding it would be better instead of putString putInt to have one function name here is why `Context.sharedPrefSet` exists use it for all types, Also quicker than getting the `SharedPreferences` instance then edit then commit or apply changes all of that in one function with default parameter for common use cases so actually you only provide 3 things fileName, key and value. <br/>
 `/*for Java*/ SharedPrefUtils.set`
 
 2. Supports **Any Type** thanks to the other module in this library which is [gson module](gson-&-gson_annotation-&-gson_processor-modules) auto conversion will be done for you so you can save any custom object to `SharedPreference` easily without making the conversion to/from String yourself.
