@@ -90,7 +90,7 @@ which is already the feature of `buildBundle` in [`core_android module`](core_an
 
 - [Full Details](shared_pref_core-module)
 
-### Features [▴](#shared_pref-module-)
+### Features [▴](#shared_pref_core-module-)
 
 1. for quicker coding it would be better instead of putString putInt to have one function name here is why `Context.sharedPrefSet` exists use it for all types, Also quicker than getting the `SharedPreferences` instance then edit then commit or apply changes all of that in one function with default parameter for common use cases so actually you only provide 3 things fileName, key and value. <br/>
 `/*for Java*/ SharedPrefUtils.set`
