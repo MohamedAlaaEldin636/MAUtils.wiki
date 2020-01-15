@@ -4,7 +4,7 @@
 
 # MAUtils<a name="contents"></a>
 
-- Multi-module Android Library to facilitate common usages.
+- Multi-module Android Library to facilitate common tasks.
 - Each module is built on top of an/other library/s to add new features to it and/or facilitates the usage of its current features.
 - Most of the modules will be very useful for almost any Android Application, Since the goal of this Library is to save the developer time by using less boilerplate code for common tasks.
 - There are some modules that are stable (via stable releases of this library) so they have been tested and won't change but those are the ones only documented in README.md & here otherwise, the rest are experimental (alpha release), so don't get confused when you see releases without the extension `-alpha.#` this yes means stable but in the meantime for some modules, not the whole library.
@@ -66,8 +66,15 @@ dependencies {
 # Currently stable modules [▴](#contents-)
 
 - [gson & gson_annotation & gson_processor modules](#gson--gson_annotation--gson_processor-modules-)
+    - [`Full Details`](gson-&-gson_annotation-&-gson_processor-modules)
 - [shared_pref_core module](#shared_pref_core-module-)
+    - [`Full Details`](shared_pref_core-module)
 - [shared_pref_annotation & shared_pref_processor modules](#shared_pref_annotation--shared_pref_processor-modules-)
+    - [`Full Details`](shared_pref_annotation-&-shared_pref_processor-modules)
+- [core_android module](#core_android-module-)
+    - [`Full Details`](core_android-module)
+- [core_kotlin module](#core_kotlin-module-)
+    - [`Full Details`](core_kotlin-module)
 
 ## gson & gson_annotation & gson_processor modules [▴](#currently-stable-modules-)
 
