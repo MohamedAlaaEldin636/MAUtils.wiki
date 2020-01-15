@@ -51,7 +51,7 @@ Ensure having mautils_version defined in your Gradle **Top-level build file** as
 
 ``` groovy
 buildscript {
-    ext.mautils_version = '1.1.0'
+    ext.mautils_version = '1.2.0'
 }
 ```
 
@@ -59,7 +59,7 @@ _**OR**_ in your gradle **app module** as below
 
 ``` groovy
 dependencies {
-    def mautils_version = '1.1.0'
+    def mautils_version = '1.2.0'
 }
 ```
 
