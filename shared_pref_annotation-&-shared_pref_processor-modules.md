@@ -15,7 +15,7 @@
 
 1. eliminates the need of a lot of constants in your codebase to define your `SharedPreferences` files names and their keys now by an annotation specific functions made according to that specific key so more concise code in generating and calling the `SharedPreferences` key/value pairs.
 
-2. Since it's built on top of [shared_pref_core module](shared_pref_core-module) it supports **Any Type** not just the types supported by `SharedPreferences` thanks to [gson module](gson-module) of this library isa.
+2. Since it's built on top of [shared_pref_core module](shared_pref_core-module) it supports **Any Type** not just the types supported by `SharedPreferences` thanks to [gson module](gson-&-gson_annotation-&-gson_processor-modules) of this library isa.
 
 3. Supports additional functions not just setter/getter for key/value pairs for ex. to have an onChange listener for `SharedPreferences` you would need the file name and get an instance then register now a function will be created for you only if you require it in the annotation `MASharedPrefFileConfigs` to register/unregister and a lot of other functions as well to have full control to do whatever suits your use case.
 
