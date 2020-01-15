@@ -1,7 +1,3 @@
-# THIS PAGE IS EXPERIMENTAL
-# THIS PAGE IS EXPERIMENTAL
-# THIS PAGE IS EXPERIMENTAL
-
 # MAUtils<a name="contents"></a>
 
 - Multi-module Android Library to facilitate common tasks.
