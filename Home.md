@@ -90,11 +90,25 @@ which is already the feature of `buildBundle` in [`core_android module`](core_an
 
 - [Full Details](shared_pref_core-module)
 
-### Features [▴](#gson--gson_annotation--gson_processor-modules-)
+### Features [▴](#shared_pref-module-)
 
 1. Custom classes -> Spans, Dialogs & Application for common use cases.
 2. Binding Adapter functions for better attributes in layout xml.
 3. extension functions for core android to facilitate common usages.
+
+## shared_pref_annotation & shared_pref_processor modules [▴](#currently-stable-modules-)
+
+- [Full Details](shared_pref_annotation-&-shared_pref_processor-modules)
+
+### Features [▴](#shared_pref_annotation--shared_pref_processor-modules-)
+
+1. eliminates the need of a lot of constants in your codebase to define your `SharedPreferences` files names and their keys now by an annotation specific functions made according to that specific key so more concise code in generating and calling the `SharedPreferences` key/value pairs.
+
+2. Since it's built on top of [shared_pref_core module](shared_pref_core-module) it supports **Any Type** not just the types supported by `SharedPreferences` thanks to [gson module](gson-&-gson_annotation-&-gson_processor-modules) of this library isa.
+
+3. Supports additional functions not just setter/getter for key/value pairs for ex. to have an onChange listener for `SharedPreferences` you would need the file name and get an instance then register now a function will be created for you only if you require it in the annotation `MASharedPrefFileConfigs` to register/unregister and a lot of other functions as well to have full control to do whatever suits your use case.
+
+4. supports default value in annotation so when you call `Context.sharedPref${FileName}_GetName()` function to get a value of a key `name` for example there will be only optional arguments no required arguments needed for more concise and better and faster coding for you, also if you don't specify a default value then it will be auto-created for you which is gonna be `0` for numbers, empty string for `String`, `false` for `Boolean` and `null` for custom types, **Also** defaultValue accepts kotlin code expressions so you can make the default value emptyList() for example if you want isa.
 
 
 
