@@ -26,9 +26,9 @@ this is only where the annotation is needed and only for root type, Not needed f
 4. support conversion for the above cases even if they are inside another class as a property.
 5. Supports conversions of types with type params even in case of nested type params no matter how deep nesting is, Without the use of `TypeToken` for kotlin consumer code 
 (for java consumer code `GsonConverter` is needed in case of any type params like `TypeToken`) isa.
-6. building on top of `core_android` module for `Bundle` using `buildBundleGson(vararg values: Any?)`
+6. building on top of [`core_android module`](core_android-module) for `Bundle` using `buildBundleGson(vararg values: Any?)`
 to save any custom object on a bundle, And surely that is, in addition, to put & get values from bundle easily without the need of explicitly mentioning the key
-which is already the feature of `buildGson` in `core_android` module. 
+which is already the feature of `buildBundle` in [`core_android module`](core_android-module). 
 
 ## Download [▴](#contents)
 
