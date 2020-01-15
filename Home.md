@@ -92,9 +92,13 @@ which is already the feature of `buildBundle` in [`core_android module`](core_an
 
 ### Features [▴](#shared_pref-module-)
 
-1. Custom classes -> Spans, Dialogs & Application for common use cases.
-2. Binding Adapter functions for better attributes in layout xml.
-3. extension functions for core android to facilitate common usages.
+1. for quicker coding it would be better instead of putString putInt to have one function name here is why `Context.sharedPrefSet` exists use it for all types, Also quicker than getting the `SharedPreferences` instance then edit then commit or apply changes all of that in one function with default parameter for common use cases so actually you only provide 3 things fileName, key and value. <br/>
+`/*for Java*/ SharedPrefUtils.set`
+
+2. Supports **Any Type** thanks to the other module in this library which is [gson module](gson-&-gson_annotation-&-gson_processor-modules) auto conversion will be done for you so you can save any custom object to `SharedPreference` easily without making the conversion to/from String yourself.
+Remember that's only in case the custom type is suitable for `SharedPreferences` otherwise for non-small sizes consider other options such as databases, files or cloud.
+
+3. additional functions are added for quick access instead of getting instance to `SharedPreferences` then performing edits for Ex. clearing all keys, removing specific key in the file or checking if a key exists you just provide the file's name and we do the rest but also all other parameters are optional for customizability so No trade-offs for the concise code.
 
 ## shared_pref_annotation & shared_pref_processor modules [▴](#currently-stable-modules-)
 
@@ -108,8 +112,22 @@ which is already the feature of `buildBundle` in [`core_android module`](core_an
 
 3. Supports additional functions not just setter/getter for key/value pairs for ex. to have an onChange listener for `SharedPreferences` you would need the file name and get an instance then register now a function will be created for you only if you require it in the annotation `MASharedPrefFileConfigs` to register/unregister and a lot of other functions as well to have full control to do whatever suits your use case.
 
-4. supports default value in annotation so when you call `Context.sharedPref${FileName}_GetName()` function to get a value of a key `name` for example there will be only optional arguments no required arguments needed for more concise and better and faster coding for you, also if you don't specify a default value then it will be auto-created for you which is gonna be `0` for numbers, empty string for `String`, `false` for `Boolean` and `null` for custom types, **Also** defaultValue accepts kotlin code expressions so you can make the default value emptyList() for example if you want isa.
+4. supports default value in annotation so when you call `Context.sharedPref${FileName}_GetName()` function to get a value of a key `name` for example there will be only optional arguments no required arguments needed for more concise and better and faster coding for you, also if you don't specify a default value then it will be auto-created for you which is gonna be `0` for numbers, empty string for `String`, `false` for `Boolean` and `null` for custom types, **Also** defaultValue accepts kotlin code expressions so you can make the default value emptyList() for example if you want isa. 
 
+## core_android module [▴](#currently-stable-modules-)
 
+- [Full Details](core_android-module)
 
+### Features [▴](#core_android-module-)
 
+1. Custom classes -> Spans, Dialogs & Application for common use cases.
+2. Binding Adapter functions for better attributes in layout xml.
+3. extension functions for core android to facilitate common usages.
+
+## core_kotlin module [▴](#currently-stable-modules-)
+
+- [Full Details](core_kotlin-module)
+
+### Features [▴](#core_kotlin-module-)
+
+1. You can think of this module as kotlin-stdlib it has extension functions to facilitate common usages in kotlin programming language.
