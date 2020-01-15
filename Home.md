@@ -18,7 +18,13 @@
     - [gson & gson_annotation & gson_processor modules](#gson--gson_annotation--gson_processor-modules-)
         - [`Full Details`](gson-&-gson_annotation-&-gson_processor-modules)
     - [shared_pref_core module](#shared_pref_core-module-)
+        - [`Full Details`](shared_pref_core-module)
     - [shared_pref_annotation & shared_pref_processor modules](#shared_pref_annotation--shared_pref_processor-modules-)
+        - [`Full Details`](shared_pref_annotation-&-shared_pref_processor-modules)
+    - [core_android module](#core_android-module-)
+        - [`Full Details`](core_android-module)
+    - [core_kotlin module](#core_kotlin-module-)
+        - [`Full Details`](core_kotlin-module)
 - [License](#license-)
 
 # Library Setup [▴](#contents-)
@@ -64,27 +70,31 @@ dependencies {
 - [shared_pref_annotation & shared_pref_processor modules](#shared_pref_annotation--shared_pref_processor-modules-)
 
 ## gson & gson_annotation & gson_processor modules [▴](#currently-stable-modules-)
-- [Full Details](link)
-- Didn't separate the base module from it's annotation & processor ones since
-mostly they are all needed together & rarely used without them. 
-- Several approaches differs depending on if the caller is a java or a kotlin consumer code,
-So for java consumer code check out the collapsed **Java Consumer Code** Word
-for how to use in java which is usally after kotlin how to use examples isa.
+
+- [Full Details](gson-&-gson_annotation-&-gson_processor-modules)
 
 ### Features [▴](#gson--gson_annotation--gson_processor-modules-)
 
 1. support conversion to/from JSON just by using extension functions of `Any?.toJson` & `String?.fromJson`.
 2. support conversion of **sealed classes** / **abstract classes** / **interfaces**
-this is only where annoation is needed and only for root type, Not needed for nested ones.
-3. (kotlin) object keyward(class) conversion maintain same instance.
-4. support conversion for above cases even if they are inside another class as a property.
-5. Supports conversions of types with type params even in case of nested type params 
-no matter how deep nesting is, Without the use of `TypeToken` for kotlin consumer code 
+this is only where the annotation is needed and only for root type, Not needed for nested ones.
+3. (kotlin) object keyword(class) conversion maintains the same instance.
+4. support conversion for the above cases even if they are inside another class as a property.
+5. Supports conversions of types with type params even in case of nested type params no matter how deep nesting is, Without the use of `TypeToken` for kotlin consumer code 
 (for java consumer code `GsonConverter` is needed in case of any type params like `TypeToken`) isa.
-6. building on top of `core_android` module for `Bundle` using `buildBundleGson(vararg values: Any?)`
-to save any cutom object on bundle, And surely that is in addition to put & get 
-values from bundle easily without the need of explicitly mentioning the key
-which is already the feature of `buildGson` in `core_android` module. 
+6. building on top of [`core_android module`](core_android-module) for `Bundle` using `buildBundleGson(vararg values: Any?)`
+to save any custom object on a bundle, And surely that is, in addition, to put & get values from bundle easily without the need of explicitly mentioning the key
+which is already the feature of `buildBundle` in [`core_android module`](core_android-module). 
+
+## shared_pref_core module [▴](#currently-stable-modules-)
+
+- [Full Details](shared_pref_core-module)
+
+### Features [▴](#gson--gson_annotation--gson_processor-modules-)
+
+1. Custom classes -> Spans, Dialogs & Application for common use cases.
+2. Binding Adapter functions for better attributes in layout xml.
+3. extension functions for core android to facilitate common usages.
 
 
 
