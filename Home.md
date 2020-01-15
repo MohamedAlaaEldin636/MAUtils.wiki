@@ -2,7 +2,7 @@
 # THIS PAGE IS EXPERIMENTAL
 # THIS PAGE IS EXPERIMENTAL
 
-# MAUtils <a name="contents"></a>
+# MAUtils<a name="contents"></a>
 
 - Multi-module Android Library to facilitate common usages.
 - Each module is built on top of an/other library/s to add new features to it and/or facilitates the usage of its current features.
