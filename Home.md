@@ -132,7 +132,7 @@ Remember that's only in case the custom type is suitable for `SharedPreferences`
 
 1. You can think of this module as kotlin-stdlib it has extension functions to facilitate common usages in kotlin programming language.
 
-## [License](https://github.com/MohamedAlaaEldin636/MAUtils/blob/master/LICENSE.MD) [▴](#contents)
+## [License](https://github.com/MohamedAlaaEldin636/MAUtils/blob/master/LICENSE.MD) [▴](#contents-)
 
 ### MAUtils is released under the [Apache 2.0 license](http://www.apache.org/licenses/).
 
